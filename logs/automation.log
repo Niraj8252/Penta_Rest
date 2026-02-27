@@ -1,0 +1,10 @@
+17:41:37.713 [main] INFO  api.test.UserTests - ******Creating user *******
+17:41:49.782 [main] INFO  api.test.UserTests - ****** user is created *******
+17:41:49.865 [main] INFO  api.test.UserTests - ******reading user info *******
+17:41:51.397 [main] INFO  api.test.UserTests - ******Updating user *******
+17:41:53.912 [main] INFO  api.test.UserTests - ******Deleting user *******
+17:47:08.790 [main] INFO  api.test.UserTests - ******Creating user *******
+17:47:21.878 [main] INFO  api.test.UserTests - ****** user is created *******
+17:47:22.036 [main] INFO  api.test.UserTests - ******reading user info *******
+17:47:23.876 [main] INFO  api.test.UserTests - ******Updating user *******
+17:47:26.525 [main] INFO  api.test.UserTests - ******Deleting user *******
